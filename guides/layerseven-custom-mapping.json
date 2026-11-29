@@ -15618,8 +15618,8 @@
       "layerseven_name": "CA EN: CRAVE2 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470445",
-      "epg_name": "Crave2",
+      "epg_id": "470403",
+      "epg_name": "Crave 2 West HD",
       "matched_key": "CRAVE2",
       "match_method": "exact"
     },
@@ -15627,8 +15627,8 @@
       "layerseven_name": "CA EN: CRAVE3 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470433",
-      "epg_name": "Crave3 HD",
+      "epg_id": "470592",
+      "epg_name": "Crave 3 West HD",
       "matched_key": "CRAVE3",
       "match_method": "exact"
     },
