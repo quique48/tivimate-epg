@@ -31,6 +31,10 @@
     <display-name lang="US">WNBA - Chicago Sky</display-name>
     <icon src="" />
   </channel>
+  <channel id="587170">
+    <display-name lang="US">NBC Chicago (Live Stream)</display-name>
+    <icon src="" />
+  </channel>
   <channel id="I25.183131.gracenote.com">
 		<display-name>Chicago Sports Network</display-name>
 		<display-name>25 Chicago Sports Network</display-name>
@@ -109,231 +113,7 @@
 		<display-name>1044</display-name>
 		<icon src="https://zpmc.tmsimg.com/h3/NowShowing/24521/s73245_ll_h15_ac.png" />
 	</channel>
-	<programme channel="465058" start="20261130000000 +0000" stop="20261130003000 +0000">
-    <title lang="zh">MidWest Outdoors</title>
-    <desc>Hunting, boating, canoeing, camping, hiking, snowmobiling.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130003000 +0000" stop="20261130010000 +0000">
-    <title lang="zh">The Fencing Show</title>
-    <desc>Step inside the electrifying world of fencing with The Fencing Show, brought to you by USA Fencing. Each episode brings viewers the best of Olympic, Paralympic, and youth competition - plus inspiring athlete stories and expert commentary that reveal the strategy, speed, and drama of this fast-paced sport. Longtime fan? Brand new to fencing? Either way, this monthly series showcases the champions a</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130010000 +0000" stop="20261130013000 +0000">
-    <title lang="zh">Pro Football Weekly</title>
-    <desc>NFL news and highlights plus a preview of the week's top match-ups.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130013000 +0000" stop="20261130020000 +0000">
-    <title lang="zh">Pro Football Weekly TV Podcast</title>
-    <desc>The best coverage in the NFL means fantasy football tips, rumors, buzz, predictions, NFL debates and the best NFL Draft coverage in the business.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130020000 +0000" stop="20261130023000 +0000">
-    <title lang="zh">Every Shift</title>
-    <desc>Get exclusive, unfiltered access to the rebuild of the Chicago Blackhawks across some of the franchise's important moments.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130023000 +0000" stop="20261130030000 +0000">
-    <title lang="zh">Blackhawks Countdown Live</title>
-    <desc>Live pregame analysis and discussion.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130030000 +0000" stop="20261130053000 +0000">
-    <title lang="zh">Live: NHL Hockey</title>
-    <desc>From the United Center in Chicago.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130053000 +0000" stop="20261130060000 +0000">
-    <title lang="zh">Chicago Blackhawks Postgame Live</title>
-    <desc>Join host Pat Boyle to recap the Blackhawks game, complete with breakdowns of the key plays and postgame interviews with players and coaches.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130060000 +0000" stop="20261130083000 +0000">
-    <title lang="zh">NBA G League Basketball</title>
-    <desc>From Wayne State Fieldhouse in Detroit, Mich.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130083000 +0000" stop="20261130090000 +0000">
-    <title lang="zh">The Fencing Show</title>
-    <desc>Step inside the electrifying world of fencing with The Fencing Show, brought to you by USA Fencing. Each episode brings viewers the best of Olympic, Paralympic, and youth competition - plus inspiring athlete stories and expert commentary that reveal the strategy, speed, and drama of this fast-paced sport. Longtime fan? Brand new to fencing? Either way, this monthly series showcases the champions a</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130090000 +0000" stop="20261130093000 +0000">
-    <title lang="zh">Every Shift</title>
-    <desc>Get exclusive, unfiltered access to the rebuild of the Chicago Blackhawks across some of the franchise's important moments.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130093000 +0000" stop="20261130120000 +0000">
-    <title lang="zh">NHL Hockey</title>
-    <desc>From the United Center in Chicago.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130120000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Fight for Life With Tony Granato</title>
-    <desc>Conversations with athletes who have faced life-altering trauma and found the courage to rise.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130130000 +0000" stop="20261130153000 +0000">
-    <title lang="zh">NBA G League Basketball</title>
-    <desc>From Wayne State Fieldhouse in Detroit, Mich.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130153000 +0000" stop="20261130160000 +0000">
-    <title lang="zh">MidWest Outdoors</title>
-    <desc>Hunting, boating, canoeing, camping, hiking, snowmobiling.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130160000 +0000" stop="20261130163000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130163000 +0000" stop="20261130170000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130170000 +0000" stop="20261130173000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130173000 +0000" stop="20261130180000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130180000 +0000" stop="20261130183000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130183000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Bathroom Makeover</title>
-    <desc>Transform your bath affordably in just one day!</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130190000 +0000" stop="20261130193000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130193000 +0000" stop="20261130200000 +0000">
-    <title lang="zh">Bathroom Makeover</title>
-    <desc>Transform your bath affordably in just one day!</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130200000 +0000" stop="20261130203000 +0000">
-    <title lang="zh">Natural Blood Pressure Management</title>
-    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130203000 +0000" stop="20261130210000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130210000 +0000" stop="20261130230000 +0000">
-    <title lang="zh">Live: Haugh &amp; Payton Show</title>
-    <desc>David Haugh and Jarrett Payton lead you into your workday by discussing the biggest sports storylines in Chicago and beyond.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130230000 +0000" stop="20261130233000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261130233000 +0000" stop="20261201000000 +0000">
-    <title lang="zh">Natural Blood Pressure Management</title>
-    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261201000000 +0000" stop="20261201023000 +0000">
+	<programme channel="465058" start="20261201000000 +0000" stop="20261201023000 +0000">
     <title lang="zh">NHL Hockey</title>
     <desc>From the United Center in Chicago.</desc>
     <date>20261201</date>
@@ -637,7 +417,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465058" start="20261202130000 +0000" stop="20261203000000 +0000">
+  <programme channel="465058" start="20261202130000 +0000" stop="20261202140000 +0000">
     <title lang="zh">Poker Night in America</title>
     <desc>The show keeps it pretty simple, emphasizing the fun personalities and stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
     <date>20261202</date>
@@ -645,1410 +425,274 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261130000000 +0000" stop="20261130060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261130060000 +0000" stop="20261130120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261130120000 +0000" stop="20261130180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261130180000 +0000" stop="20261201000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261201000000 +0000" stop="20261201060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261201060000 +0000" stop="20261201120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261201120000 +0000" stop="20261201180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261201180000 +0000" stop="20261202000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261202000000 +0000" stop="20261202060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261202140000 +0000" stop="20261202150000 +0000">
+    <title lang="zh">CHSN Podcast Come Alive!</title>
+    <desc>The best-of moments and key discussions from all of CHSN's podcast moments.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261202060000 +0000" stop="20261202120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261202150000 +0000" stop="20261202153000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261202120000 +0000" stop="20261202180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261202153000 +0000" stop="20261202160000 +0000">
+    <title lang="zh">MidWest Outdoors</title>
+    <desc>Hunting, boating, canoeing, camping, hiking, snowmobiling.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261202180000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261202160000 +0000" stop="20261202163000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261202163000 +0000" stop="20261202170000 +0000">
+    <title lang="zh">Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202170000 +0000" stop="20261202173000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202173000 +0000" stop="20261202180000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202180000 +0000" stop="20261202183000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202183000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202190000 +0000" stop="20261202193000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202193000 +0000" stop="20261202200000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202200000 +0000" stop="20261202203000 +0000">
+    <title lang="zh">Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202203000 +0000" stop="20261202210000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202210000 +0000" stop="20261202230000 +0000">
+    <title lang="zh">Live: Haugh &amp; Payton Show</title>
+    <desc>David Haugh and Jarrett Payton lead you into your workday by discussing the biggest sports storylines in Chicago and beyond.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202230000 +0000" stop="20261202233000 +0000">
+    <title lang="zh">Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261202233000 +0000" stop="20261203000000 +0000">
+    <title lang="zh">Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261203000000 +0000" stop="20261203003000 +0000">
+    <title lang="zh">MidWest Outdoors</title>
+    <desc>Hunting, boating, canoeing, camping, hiking, snowmobiling.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261203060000 +0000" stop="20261203120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203003000 +0000" stop="20261203013000 +0000">
+    <title lang="zh">CHSN Podcast Come Alive!</title>
+    <desc>The best-of moments and key discussions from all of CHSN's podcast moments.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261203120000 +0000" stop="20261203180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203013000 +0000" stop="20261203023000 +0000">
+    <title lang="zh">Sidelined with Brooke Fletcher and Dani Klupenger</title>
+    <desc>A lively sports podcast hosted by Brooke Fletcher and Dani Klupenger, blending game talk with pop culture, fashion, and more-giving women a fresh voice in the world of sports.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261203180000 +0000" stop="20261204000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203023000 +0000" stop="20261203030000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261204000000 +0000" stop="20261204060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261204060000 +0000" stop="20261204120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261204120000 +0000" stop="20261204180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261204180000 +0000" stop="20261205000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261205000000 +0000" stop="20261205060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261205060000 +0000" stop="20261205120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261205120000 +0000" stop="20261205180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261205180000 +0000" stop="20261206000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261206000000 +0000" stop="20261206060000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261206060000 +0000" stop="20261206120000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261206120000 +0000" stop="20261206180000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261206180000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465677" start="20261207000000 +0000" stop="20261208000000 +0000">
-    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
-    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261130010000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261130070000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261130130000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261130190000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261201010000 +0000" stop="20261201070000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261201070000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261201130000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261201190000 +0000" stop="20261202010000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202010000 +0000" stop="20261202070000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202070000 +0000" stop="20261202090000 +0000">
-    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
-    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="zh">New York Knicks at Chicago Bulls</title>
-    <desc>New York Knicks at Chicago Bulls @ United Center in Chicago on NBC</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">New York Knicks at Chicago Bulls possible Overtime</title>
-    <desc />
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202130000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261202190000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261203010000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+  <programme channel="465058" start="20261203030000 +0000" stop="20261203033000 +0000">
+    <title lang="zh">The Fencing Show</title>
+    <desc>Step inside the electrifying world of fencing with The Fencing Show, brought to you by USA Fencing. Each episode brings viewers the best of Olympic, Paralympic, and youth competition - plus inspiring athlete stories and expert commentary that reveal the strategy, speed, and drama of this fast-paced sport. Longtime fan? Brand new to fencing? Either way, this monthly series showcases the champions a</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261203070000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+  <programme channel="465058" start="20261203033000 +0000" stop="20261203043000 +0000">
+    <title lang="zh">Poker Night in America</title>
+    <desc>The show keeps it pretty simple, emphasizing the fun personalities and stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261203130000 +0000" stop="20261203190000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+  <programme channel="465058" start="20261203043000 +0000" stop="20261203053000 +0000">
+    <title lang="zh">CHSN Podcast Come Alive!</title>
+    <desc>The best-of moments and key discussions from all of CHSN's podcast moments.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261203190000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+  <programme channel="465058" start="20261203053000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261204010000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261204070000 +0000" stop="20261204090000 +0000">
-    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
-    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261204090000 +0000" stop="20261204120000 +0000">
-    <title lang="zh">Cleveland Cavaliers at Chicago Bulls</title>
-    <desc>Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261204120000 +0000" stop="20261204130000 +0000">
-    <title lang="zh">Cleveland Cavaliers at Chicago Bulls possible Overtime</title>
-    <desc />
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261204130000 +0000" stop="20261204190000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261204190000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261205010000 +0000" stop="20261205070000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261205070000 +0000" stop="20261205130000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261205130000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261205190000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261206010000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261206070000 +0000" stop="20261206130000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261206130000 +0000" stop="20261206190000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465543" start="20261206190000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
-    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261130010000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261130070000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261130130000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261130190000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261201010000 +0000" stop="20261201070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261201070000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261201130000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261201190000 +0000" stop="20261202010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261202010000 +0000" stop="20261202070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261202070000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261202130000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261202190000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261203010000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203060000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Bulls Podcast</title>
+    <desc>Camron Smith and K. C. Johnson break down the latest news, interviews, and insider updates from around the team.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261203070000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203070000 +0000" stop="20261203073000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261203130000 +0000" stop="20261203190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203073000 +0000" stop="20261203083000 +0000">
+    <title lang="zh">Legends in Session With Horace Grant</title>
+    <desc>Four-time NBA champion Horace Grant interviews iconic basketball figures, offering unscripted conversations about their careers, memorable games and the era that defined the sport.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261203190000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+  <programme channel="465058" start="20261203083000 +0000" stop="20261203090000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261204010000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261204070000 +0000" stop="20261204130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261204130000 +0000" stop="20261204190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261204190000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261205010000 +0000" stop="20261205070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261205070000 +0000" stop="20261205130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261205130000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261205190000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261206010000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261206070000 +0000" stop="20261206130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261206130000 +0000" stop="20261206190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576468" start="20261206190000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261130010000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261130070000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261130130000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261130190000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261201010000 +0000" stop="20261201070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261201070000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261201130000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261201190000 +0000" stop="20261202010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261202010000 +0000" stop="20261202070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261202070000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261202130000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261202190000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261203010000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203090000 +0000" stop="20261203100000 +0000">
+    <title lang="zh">Fight for Life With Tony Granato</title>
+    <desc>Conversations with athletes who have faced life-altering trauma and found the courage to rise.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261203070000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203100000 +0000" stop="20261203110000 +0000">
+    <title lang="zh">Bulls Podcast</title>
+    <desc>Camron Smith and K. C. Johnson break down the latest news, interviews, and insider updates from around the team.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261203130000 +0000" stop="20261203190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203110000 +0000" stop="20261203113000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261203190000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203113000 +0000" stop="20261203123000 +0000">
+    <title lang="zh">Bulls Podcast</title>
+    <desc>Camron Smith and K. C. Johnson break down the latest news, interviews, and insider updates from around the team.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261204010000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261204070000 +0000" stop="20261204130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261204130000 +0000" stop="20261204190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261204190000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261205010000 +0000" stop="20261205070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261205070000 +0000" stop="20261205130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261205130000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261205190000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261206010000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261206070000 +0000" stop="20261206130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261206130000 +0000" stop="20261206190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576478" start="20261206190000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261130010000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261130070000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261130130000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261130190000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261201010000 +0000" stop="20261201070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261201070000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261201130000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261201190000 +0000" stop="20261202010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261202010000 +0000" stop="20261202070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261202070000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261202130000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261202190000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261203010000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203123000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">The Big Pro Football Show</title>
+    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
     <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261203070000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+  <programme channel="465058" start="20261203130000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Poker Night in America</title>
+    <desc>The show keeps it pretty simple, emphasizing the fun personalities and stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
     <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261203130000 +0000" stop="20261203190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261203190000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261204010000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261204070000 +0000" stop="20261204130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261204130000 +0000" stop="20261204190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261204190000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261205010000 +0000" stop="20261205070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261205070000 +0000" stop="20261205130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261205130000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261205190000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261206010000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261206070000 +0000" stop="20261206130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261206130000 +0000" stop="20261206190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576563" start="20261206190000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261130010000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261130070000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261130130000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261130190000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261201010000 +0000" stop="20261201070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261201070000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261201130000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261201190000 +0000" stop="20261202010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261202010000 +0000" stop="20261202070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261202070000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261202130000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261202190000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261203010000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261203070000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261203130000 +0000" stop="20261203190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261203190000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261204010000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261204070000 +0000" stop="20261204130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261204130000 +0000" stop="20261204190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261204190000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261205010000 +0000" stop="20261205070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261205070000 +0000" stop="20261205130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261205130000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261205190000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261206010000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="576572" start="20261206070000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261130030000 +0000" stop="20261130053000 +0000">
-    <title lang="zh">Minnesota Wild at Chicago Blackhawks</title>
-    <desc>Minnesota Wild at Chicago Blackhawks @ United Center in Chicago on NHL Net</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261130053000 +0000" stop="20261130060000 +0000">
-    <title lang="zh">Minnesota Wild at Chicago Blackhawks possible Overtime</title>
-    <desc />
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261130060000 +0000" stop="20261130120000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 11/30/2026 07:30 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 11/30/2026 07:30 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261130120000 +0000" stop="20261130180000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 11/30/2026 07:30 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 11/30/2026 07:30 PM EST</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261130180000 +0000" stop="20261201000000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 11/30/2026 07:30 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 11/30/2026 07:30 PM EST</desc>
-    <date>20261130</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2293,9 +937,1529 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465634" start="20261207000000 +0000" stop="20261208000000 +0000">
+  <programme channel="465634" start="20261207000000 +0000" stop="20261207060000 +0000">
     <title lang="zh">Next game: Edmonton Oilers at Chicago Blackhawks at 12/06/2026 07:00 PM EST</title>
     <desc>Next game: Edmonton Oilers at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/06/2026 07:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207060000 +0000" stop="20261207080000 +0000">
+    <title lang="zh">Next game: Edmonton Oilers at Chicago Blackhawks at 12/06/2026 07:00 PM EST</title>
+    <desc>Next game: Edmonton Oilers at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/06/2026 07:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207080000 +0000" stop="20261207103000 +0000">
+    <title lang="zh">Edmonton Oilers at Chicago Blackhawks</title>
+    <desc>Edmonton Oilers at Chicago Blackhawks @ United Center in Chicago on ESPN+</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207103000 +0000" stop="20261207110000 +0000">
+    <title lang="zh">Edmonton Oilers at Chicago Blackhawks possible Overtime</title>
+    <desc />
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207110000 +0000" stop="20261207170000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Pittsburgh Penguins at 12/08/2026 07:30 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Pittsburgh Penguins @ PPG Paints Arena in Pittsburgh on ESPN+ at 12/08/2026 07:30 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207170000 +0000" stop="20261207230000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Pittsburgh Penguins at 12/08/2026 07:30 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Pittsburgh Penguins @ PPG Paints Arena in Pittsburgh on ESPN+ at 12/08/2026 07:30 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261207230000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Pittsburgh Penguins at 12/08/2026 07:30 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Pittsburgh Penguins @ PPG Paints Arena in Pittsburgh on ESPN+ at 12/08/2026 07:30 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261201000000 +0000" stop="20261201060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261201060000 +0000" stop="20261201120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261201120000 +0000" stop="20261201180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261201180000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261202000000 +0000" stop="20261202060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261202060000 +0000" stop="20261202120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261202120000 +0000" stop="20261202180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261202180000 +0000" stop="20261203000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261203000000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261203060000 +0000" stop="20261203120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261203120000 +0000" stop="20261203180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261203180000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261204000000 +0000" stop="20261204060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261204060000 +0000" stop="20261204120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261204120000 +0000" stop="20261204180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261204180000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261205060000 +0000" stop="20261205120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261205120000 +0000" stop="20261205180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261205180000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261206000000 +0000" stop="20261206060000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261206060000 +0000" stop="20261206120000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261206120000 +0000" stop="20261206180000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261206180000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207000000 +0000" stop="20261207020000 +0000">
+    <title lang="zh">Next game: Jacksonville Jaguars at Chicago Bears at 12/06/2026 01:00 PM EST</title>
+    <desc>Next game: Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox at 12/06/2026 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207020000 +0000" stop="20261207053000 +0000">
+    <title lang="zh">Jacksonville Jaguars at Chicago Bears</title>
+    <desc>Jacksonville Jaguars at Chicago Bears @ Soldier Field in Chicago on Fox</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207053000 +0000" stop="20261207060000 +0000">
+    <title lang="zh">Jacksonville Jaguars at Chicago Bears possible Overtime</title>
+    <desc />
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207060000 +0000" stop="20261207120000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207120000 +0000" stop="20261207180000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261207180000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465677" start="20261208000000 +0000" stop="20261209000000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201000000 +0000" stop="20261201010000 +0000">
+    <title lang="zh">NBC 5 News Today</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201010000 +0000" stop="20261201020000 +0000">
+    <title lang="zh">Live: NBC 5 News</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201020000 +0000" stop="20261201023000 +0000">
+    <title lang="zh">Live: Chicago Today</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201023000 +0000" stop="20261201030000 +0000">
+    <title lang="zh">Hollywood Reeltime</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201030000 +0000" stop="20261201040000 +0000">
+    <title lang="zh">NBC 5 News Midday</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201040000 +0000" stop="20261201050000 +0000">
+    <title lang="zh">NBC 5 News Midday</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201050000 +0000" stop="20261201055900 +0000">
+    <title lang="zh">NBC 5 News Midday</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201055900 +0000" stop="20261201065800 +0000">
+    <title lang="zh">Live: NBC 5 News</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201065800 +0000" stop="20261201073000 +0000">
+    <title lang="zh">Live: NBC 5 News</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201073000 +0000" stop="20261201075900 +0000">
+    <title lang="zh">NBC 5 News</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="587170" start="20261201075900 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Live: NBC 5 News</title>
+    <desc>Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261201010000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261201070000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261201130000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261201190000 +0000" stop="20261202010000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202010000 +0000" stop="20261202070000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202070000 +0000" stop="20261202090000 +0000">
+    <title lang="zh">Next game: New York Knicks at Chicago Bulls at 12/01/2026 08:00 PM EST</title>
+    <desc>Next game: New York Knicks at Chicago Bulls @ United Center in Chicago on NBC at 12/01/2026 08:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202090000 +0000" stop="20261202120000 +0000">
+    <title lang="zh">New York Knicks at Chicago Bulls</title>
+    <desc>New York Knicks at Chicago Bulls @ United Center in Chicago on NBC</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202120000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">New York Knicks at Chicago Bulls possible Overtime</title>
+    <desc />
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202130000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261202190000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261203010000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261203070000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261203130000 +0000" stop="20261203190000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261203190000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204010000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204070000 +0000" stop="20261204090000 +0000">
+    <title lang="zh">Next game: Cleveland Cavaliers at Chicago Bulls at 12/03/2026 08:00 PM EST</title>
+    <desc>Next game: Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV at 12/03/2026 08:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="zh">Cleveland Cavaliers at Chicago Bulls</title>
+    <desc>Cleveland Cavaliers at Chicago Bulls @ United Center in Chicago on NBA TV</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="zh">Cleveland Cavaliers at Chicago Bulls possible Overtime</title>
+    <desc />
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204130000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261204190000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261205010000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261205070000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261205130000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261205190000 +0000" stop="20261206010000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261206010000 +0000" stop="20261206070000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261206070000 +0000" stop="20261206130000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261206130000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261206190000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261207010000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261207070000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261207130000 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465543" start="20261207190000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next game: Houston Rockets at Chicago Bulls at 12/13/2026 06:00 PM EST</title>
+    <desc>Next game: Houston Rockets at Chicago Bulls @ United Center in Chicago at 12/13/2026 06:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261201010000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261201070000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261201130000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261201190000 +0000" stop="20261202010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261202010000 +0000" stop="20261202070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261202070000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261202130000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261202190000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261203010000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261203070000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261203130000 +0000" stop="20261203190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261203190000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261204010000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261204070000 +0000" stop="20261204130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261204130000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261204190000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261205010000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261205070000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261205130000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261205190000 +0000" stop="20261206010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261206010000 +0000" stop="20261206070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261206070000 +0000" stop="20261206130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261206130000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261206190000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261207010000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261207070000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261207130000 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576468" start="20261207190000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261201010000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261201070000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261201130000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261201190000 +0000" stop="20261202010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261202010000 +0000" stop="20261202070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261202070000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261202130000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261202190000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261203010000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261203070000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261203130000 +0000" stop="20261203190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261203190000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261204010000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261204070000 +0000" stop="20261204130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261204130000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261204190000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261205010000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261205070000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261205130000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261205190000 +0000" stop="20261206010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261206010000 +0000" stop="20261206070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261206070000 +0000" stop="20261206130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261206130000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261206190000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261207010000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261207070000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261207130000 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576478" start="20261207190000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261201010000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261201070000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261201130000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261201190000 +0000" stop="20261202010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261202010000 +0000" stop="20261202070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261202070000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261202130000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261202190000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261203010000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261203070000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261203130000 +0000" stop="20261203190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261203190000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261204010000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261204070000 +0000" stop="20261204130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261204130000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261204190000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261205010000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261205070000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261205130000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261205190000 +0000" stop="20261206010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261206010000 +0000" stop="20261206070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261206070000 +0000" stop="20261206130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261206130000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261206190000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261207010000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261207070000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261207130000 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576563" start="20261207190000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261201010000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261201070000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261201130000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261201190000 +0000" stop="20261202010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261202010000 +0000" stop="20261202070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261202070000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261202130000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261202190000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261203010000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261203070000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261203130000 +0000" stop="20261203190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261203190000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261204010000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261204070000 +0000" stop="20261204130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261204130000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261204190000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261205010000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261205070000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261205130000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261205190000 +0000" stop="20261206010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261206010000 +0000" stop="20261206070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261206070000 +0000" stop="20261206130000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261206130000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261206190000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261207010000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="576572" start="20261207070000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
