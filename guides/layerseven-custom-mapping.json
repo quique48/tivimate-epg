@@ -181,6 +181,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: BUZZR",
+      "category": "US| ENTERTAINMENT HD/4K",
+      "country": "US",
+      "epg_id": "I32.3.108536.gracenote.com",
+      "epg_name": "BUZZR",
+      "matched_key": "BUZZR",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: BYU TV",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US",
@@ -256,7 +265,7 @@
       "layerseven_name": "US: COURT TV HD",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US",
-      "epg_id": "465226",
+      "epg_id": "I9.3.83118.gracenote.com",
       "epg_name": "Court TV",
       "matched_key": "COURT TV",
       "match_method": "exact"
@@ -1153,6 +1162,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: WGN9",
+      "category": "US| ENTERTAINMENT HD/4K",
+      "country": "US",
+      "epg_id": "I9.1.20455.gracenote.com",
+      "epg_name": "WGN 9",
+      "matched_key": "WGN9",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: KTLA LOS ANGELES HD",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US",
@@ -1162,10 +1180,19 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: ION PLUS 4K",
+      "category": "US| ENTERTAINMENT HD/4K",
+      "country": "US",
+      "epg_id": "I38.5.24127.gracenote.com",
+      "epg_name": "ION Plus",
+      "matched_key": "ION PLUS",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: ION MYSTERY HD",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US",
-      "epg_id": "492942",
+      "epg_id": "I60.2.68257.gracenote.com",
       "epg_name": "ION Mystery",
       "matched_key": "ION MYSTERY",
       "match_method": "exact"
@@ -3147,6 +3174,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: FOX WEATHER HD",
+      "category": "US| FOX HD/4K",
+      "country": "US",
+      "epg_id": "I32.5.125045.gracenote.com",
+      "epg_name": "Fox Weather",
+      "matched_key": "FOX WEATHER",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: FOX NEWS CHANNEL 4K",
       "category": "US| FOX HD/4K",
       "country": "US",
@@ -3735,6 +3771,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: FOX 2 HD [SAN FRANCISCO]",
+      "category": "US| FOX HD/4K",
+      "country": "US",
+      "epg_id": "I40.1.21211.gracenote.com",
+      "epg_name": "FOX San Francisco.",
+      "matched_key": "FOX SAN FRANCISCO",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: FOX 4 (KDFW) DALLAS HD",
       "category": "US| FOX HD/4K",
       "country": "US",
@@ -3853,6 +3898,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: FOX 7 HD [AUSTIN]",
+      "category": "US| FOX HD/4K",
+      "country": "US",
+      "epg_id": "I7.1.31222.gracenote.com",
+      "epg_name": "FOX Austin",
+      "matched_key": "FOX AUSTIN",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: FOX 8 (WGHP) HIGH POINT HD",
       "category": "US| FOX HD/4K",
       "country": "US",
@@ -3964,10 +4018,11 @@
       "layerseven_name": "US: FOX 11 (KTTV) LOS ANGELES HD",
       "category": "US| FOX HD/4K",
       "country": "US",
-      "epg_id": "466724",
-      "epg_name": "KTTV-DT",
+      "epg_id": "I11.1.20450.gracenote.com",
+      "epg_name": "US - FOX Los Angeles",
       "matched_key": "KTTV",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466724"
     },
     {
       "layerseven_name": "US: FOX 11 (WLUK) GREEN BAY HD",
@@ -4178,6 +4233,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: FOX 21 HD [GREENVILLE SC]",
+      "category": "US| FOX HD/4K",
+      "country": "US",
+      "epg_id": "I54.1.30439.gracenote.com",
+      "epg_name": "FOX Greenville",
+      "matched_key": "FOX GREENVILLE",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: FOX 21 (KXRM) COLORADO SPRINGS HD",
       "category": "US| FOX HD/4K",
       "country": "US",
@@ -4249,6 +4313,15 @@
       "epg_id": "468605",
       "epg_name": "KSAS-DT",
       "matched_key": "KSAS",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: FOX 24 HD [FORT SMITH]",
+      "category": "US| FOX HD/4K",
+      "country": "US",
+      "epg_id": "I24.1.52320.gracenote.com",
+      "epg_name": "FOX Fort Smith",
+      "matched_key": "FOX FORT SMITH",
       "match_method": "exact"
     },
     {
@@ -5080,10 +5153,11 @@
       "layerseven_name": "US: FOX (KTTV)",
       "category": "US| FOX HD/4K",
       "country": "US",
-      "epg_id": "466724",
-      "epg_name": "KTTV-DT",
+      "epg_id": "I11.1.20450.gracenote.com",
+      "epg_name": "US - FOX Los Angeles",
       "matched_key": "KTTV",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466724"
     },
     {
       "layerseven_name": "US: FOX (KTVI)",
@@ -5889,6 +5963,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: CBS 2 WCBS (NEW YORK) HD",
+      "category": "US| CBS HD/4K",
+      "country": "US",
+      "epg_id": "I2.1.16689.gracenote.com",
+      "epg_name": "CBS New York",
+      "matched_key": "CBS NEW YORK",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: CBS 2 (KDKA) PITTSBURGH HD",
       "category": "US| CBS HD/4K",
       "country": "US",
@@ -5911,10 +5994,11 @@
       "layerseven_name": "US: CBS 2 (KCBS) LOS ANGELES HD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "469378",
-      "epg_name": "KCBS-DT",
+      "epg_id": "I2.1.19567.gracenote.com",
+      "epg_name": "US - CBS Los Angeles",
       "matched_key": "KCBS",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469378"
     },
     {
       "layerseven_name": "US: CBS 2 (KGAN) CEDAR RAPIDS HD",
@@ -6238,10 +6322,11 @@
       "layerseven_name": "US: CBS 4 (WCCO) MINNEAPOLIS HD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "469181",
-      "epg_name": "WCCO-DT",
+      "epg_id": "I4.1.21234.gracenote.com",
+      "epg_name": "US - CBS News Minneapolis",
       "matched_key": "WCCO",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469181"
     },
     {
       "layerseven_name": "US: CBS 4 (WFOR) MIAMI HD",
@@ -6319,10 +6404,11 @@
       "layerseven_name": "US: CBS 5 (KFSM) FORT SMITH HD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "467319",
-      "epg_name": "KFSM-DT",
+      "epg_id": "I5.1.32817.gracenote.com",
+      "epg_name": "US - CBS News Fort Smith",
       "matched_key": "KFSM",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "467319"
     },
     {
       "layerseven_name": "US: CBS 5 (KGMB) HONOLULU HD",
@@ -6527,10 +6613,11 @@
       "layerseven_name": "US: CBS 7 (KIRO) SEATTLE HD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "467724",
-      "epg_name": "KIRO-LD",
+      "epg_id": "I7.1.73870.gracenote.com",
+      "epg_name": "US - CBS Seattle",
       "matched_key": "KIRO",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "467724"
     },
     {
       "layerseven_name": "US: CBS 7 (KOAM) JOPLIN HD",
@@ -6789,10 +6876,11 @@
       "layerseven_name": "US: CBS 10 (WBNS) COLUMBHD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "466899",
-      "epg_name": "WBNS-DT",
+      "epg_id": "I10.1.19607.gracenote.com",
+      "epg_name": "US - CBS News Columbus",
       "matched_key": "WBNS",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466899"
     },
     {
       "layerseven_name": "US: CBS 10 (KZTV) CORPCHRISTI HD",
@@ -7094,10 +7182,11 @@
       "layerseven_name": "US: CBS 13 (KOVR) STOCKTON HD",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "466087",
-      "epg_name": "KOVR-DT",
+      "epg_id": "I13.1.21214.gracenote.com",
+      "epg_name": "US - CBS News Sacramento",
       "matched_key": "KOVR",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466087"
     },
     {
       "layerseven_name": "US: CBS 13 (KRQE) ALBUQUERQUE HD",
@@ -7214,10 +7303,11 @@
       "layerseven_name": "US: CBS 13 SACRAMENTO CA (KOVR)",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "466087",
-      "epg_name": "KOVR-DT",
+      "epg_id": "I13.1.21214.gracenote.com",
+      "epg_name": "US - CBS News Sacramento",
       "matched_key": "KOVR",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466087"
     },
     {
       "layerseven_name": "US: CBS 14 (KMEG) SIOUX CITY HD",
@@ -7563,6 +7653,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: CBS 46 (WGCL) ATLANTA HD",
+      "category": "US| CBS HD/4K",
+      "country": "US",
+      "epg_id": "I46.1.24505.gracenote.com",
+      "epg_name": "CBS Atlanta",
+      "matched_key": "CBS ATLANTA",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: CBS 47 (KGPE) FRESNO HD",
       "category": "US| CBS HD/4K",
       "country": "US",
@@ -7748,10 +7847,11 @@
       "layerseven_name": "US: CBS (WCCO)",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "469181",
-      "epg_name": "WCCO-DT",
+      "epg_id": "I4.1.21234.gracenote.com",
+      "epg_name": "US - CBS News Minneapolis",
       "matched_key": "WCCO",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469181"
     },
     {
       "layerseven_name": "US: CBS (WFOR)",
@@ -7883,10 +7983,11 @@
       "layerseven_name": "US:  California CBS (KOVR) Sacramento",
       "category": "US| CBS HD/4K",
       "country": "US",
-      "epg_id": "466087",
-      "epg_name": "KOVR-DT",
+      "epg_id": "I13.1.21214.gracenote.com",
+      "epg_name": "US - CBS News Sacramento",
       "matched_key": "KOVR",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466087"
     },
     {
       "layerseven_name": "US: NBC (WCNC) CHARLOTTE 4K",
@@ -7910,10 +8011,11 @@
       "layerseven_name": "US: NBC 2 (KPRC) HOUSTON HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "468285",
-      "epg_name": "KPRC-DT",
+      "epg_id": "I2.1.21250.gracenote.com",
+      "epg_name": "US - NBC News Houston",
       "matched_key": "KPRC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "468285"
     },
     {
       "layerseven_name": "US: NBC 2 (WESH) DAYTONA BEACH HD",
@@ -8092,10 +8194,11 @@
       "layerseven_name": "US: NBC 4 (KNBC) LOS ANGELES HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "469871",
-      "epg_name": "KNBC-DT",
+      "epg_id": "I4.1.19568.gracenote.com",
+      "epg_name": "US - NBC News Los Angeles",
       "matched_key": "KNBC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469871"
     },
     {
       "layerseven_name": "US: NBC 4 (KARK) LITTLE ROCK HD",
@@ -8502,10 +8605,11 @@
       "layerseven_name": "US: NBC 7 (KTVB) BOISE HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "470032",
-      "epg_name": "KTVB-DT",
+      "epg_id": "I7.1.43333.gracenote.com",
+      "epg_name": "US - NBC News Boise",
       "matched_key": "KTVB",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "470032"
     },
     {
       "layerseven_name": "US: NBC 7 (KWWL) WATERLOO HD",
@@ -8644,6 +8748,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: NBC 8 HD [LAREDO]",
+      "category": "US| NBC HD/4K",
+      "country": "US",
+      "epg_id": "I8.1.43675.gracenote.com",
+      "epg_name": "NBC Laredo",
+      "matched_key": "NBC LAREDO",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: NBC 9 (KTSM) EL PASO HD",
       "category": "US| NBC HD/4K",
       "country": "US",
@@ -8701,10 +8814,11 @@
       "layerseven_name": "US: NBC 10 (WBIR) KNOXVILLE HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "467710",
-      "epg_name": "WBIR-DT",
+      "epg_id": "I10.1.31654.gracenote.com",
+      "epg_name": "US - NBC News Knoxville",
       "matched_key": "WBIR",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "467710"
     },
     {
       "layerseven_name": "US: NBC 10 (WCAU) PHILADELPHIA HD",
@@ -8794,10 +8908,11 @@
       "layerseven_name": "US: NBC 11 (KARE) MINNEAPOLIS HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "468830",
-      "epg_name": "KARE-DT",
+      "epg_id": "I11.1.20505.gracenote.com",
+      "epg_name": "US - NBC News Minneapolis",
       "matched_key": "KARE",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "468830"
     },
     {
       "layerseven_name": "US: NBC 11 (KVLY) FARGO HD",
@@ -8830,10 +8945,11 @@
       "layerseven_name": "US: NBC 11 (WXIA) ATLANTA HD",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "466182",
-      "epg_name": "WXIA-DT",
+      "epg_id": "I11.1.19587.gracenote.com",
+      "epg_name": "US - NBC News Atlanta",
       "matched_key": "WXIA",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466182"
     },
     {
       "layerseven_name": "US: NBC 11 HD [BALTIMORE]",
@@ -9200,6 +9316,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: NBC 27 HD [TOPEKA]",
+      "category": "US| NBC HD/4K",
+      "country": "US",
+      "epg_id": "I27.1.33503.gracenote.com",
+      "epg_name": "NBC Topeka",
+      "matched_key": "NBC TOPEKA",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: NBC 28 (WBRE) WILKES-BARRE HD",
       "category": "US| NBC HD/4K",
       "country": "US",
@@ -9412,19 +9537,21 @@
       "layerseven_name": "US: NBC (KARE)",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "468830",
-      "epg_name": "KARE-DT",
+      "epg_id": "I11.1.20505.gracenote.com",
+      "epg_name": "US - NBC News Minneapolis",
       "matched_key": "KARE",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "468830"
     },
     {
       "layerseven_name": "US: NBC (KNBC)",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "469871",
-      "epg_name": "KNBC-DT",
+      "epg_id": "I4.1.19568.gracenote.com",
+      "epg_name": "US - NBC News Los Angeles",
       "matched_key": "KNBC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469871"
     },
     {
       "layerseven_name": "US: NBC (WBTS)",
@@ -9532,10 +9659,11 @@
       "layerseven_name": "US: NBC (WXIA)",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "466182",
-      "epg_name": "WXIA-DT",
+      "epg_id": "I11.1.19587.gracenote.com",
+      "epg_name": "US - NBC News Atlanta",
       "matched_key": "WXIA",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "466182"
     },
     {
       "layerseven_name": "US: NBC (KNSD)",
@@ -9578,10 +9706,11 @@
       "layerseven_name": "US: NBC (KPRC)",
       "category": "US| NBC HD/4K",
       "country": "US",
-      "epg_id": "468285",
-      "epg_name": "KPRC-DT",
+      "epg_id": "I2.1.21250.gracenote.com",
+      "epg_name": "US - NBC News Houston",
       "matched_key": "KPRC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "468285"
     },
     {
       "layerseven_name": "US: NBC (KSDK)",
@@ -9784,6 +9913,24 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: NBC SPORTS CHICAGO 4K",
+      "category": "US| NBC HD/4K",
+      "country": "US",
+      "epg_id": "I62.2.62338.gracenote.com",
+      "epg_name": "NBC Sports Chicago",
+      "matched_key": "NBC SPORTS CHICAGO",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: NBC SPORTS CHICAGO HD",
+      "category": "US| NBC HD/4K",
+      "country": "US",
+      "epg_id": "I62.2.62338.gracenote.com",
+      "epg_name": "NBC Sports Chicago",
+      "matched_key": "NBC SPORTS CHICAGO",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: NBC SPORTS NETWORK 4K",
       "category": "US| NBC HD/4K",
       "country": "US",
@@ -9826,6 +9973,24 @@
       "epg_id": "465150",
       "epg_name": "ABC News Live",
       "matched_key": "ABC NEWS LIVE",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: ABC HD [NEW YORK]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I7.1.20453.gracenote.com",
+      "epg_name": "ABC New York",
+      "matched_key": "ABC NEW YORK",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: ABC 2 HD [ATLANTA]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I2.1.19586.gracenote.com",
+      "epg_name": "ABC Atlanta",
+      "matched_key": "ABC ATLANTA",
       "match_method": "exact"
     },
     {
@@ -10013,10 +10178,11 @@
       "layerseven_name": "US: ABC 7 (KABC) LOS ANGELES HD",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "470185",
-      "epg_name": "KABC-DT",
+      "epg_id": "I7.1.19570.gracenote.com",
+      "epg_name": "US - ABC Los Angeles",
       "matched_key": "KABC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "470185"
     },
     {
       "layerseven_name": "US: ABC 7 HD [FORT MYERS]",
@@ -10058,10 +10224,11 @@
       "layerseven_name": "US: ABC 7 (KGO) SAN FRANCISCO HD",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "469603",
-      "epg_name": "KGO-LD",
+      "epg_id": "I7.1.19574.gracenote.com",
+      "epg_name": "US - ABC News San Francisco",
       "matched_key": "KGO",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469603"
     },
     {
       "layerseven_name": "US: ABC 7 (WJLA) WASHINGTON HD",
@@ -10157,6 +10324,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: ABC 9 HD [SYRACUSE]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I9.1.35712.gracenote.com",
+      "epg_name": "ABC Syracuse",
+      "matched_key": "ABC SYRACUSE",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: ABC 9 COLUMBUS GA (WTVM) HD",
       "category": "US| ABC HD/4K",
       "country": "US",
@@ -10169,10 +10345,11 @@
       "layerseven_name": "US: ABC 10 (KXTV) SACRAMENTO HD",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "468366",
-      "epg_name": "KXTV-DT",
+      "epg_id": "I10.1.20775.gracenote.com",
+      "epg_name": "US - ABC News Sacramento",
       "matched_key": "KXTV",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "468366"
     },
     {
       "layerseven_name": "US: ABC 10 (KGTV) SAN DIEGO HD",
@@ -10199,6 +10376,15 @@
       "epg_id": "466285",
       "epg_name": "WPLG-DT",
       "matched_key": "WPLG",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: ABC 10 HD [ALBANY]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I10.1.32470.gracenote.com",
+      "epg_name": "ABC Albany",
+      "matched_key": "ABC ALBANY",
       "match_method": "exact"
     },
     {
@@ -10253,10 +10439,11 @@
       "layerseven_name": "US: ABC 12 (KSAT) SAN ANTONIO HD",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "469367",
-      "epg_name": "KSAT-DT",
+      "epg_id": "I12.1.21662.gracenote.com",
+      "epg_name": "US - ABC San Antonio",
       "matched_key": "KSAT",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469367"
     },
     {
       "layerseven_name": "US: ABC 12 (WISN) MILWAUKEE HD",
@@ -10271,10 +10458,11 @@
       "layerseven_name": "US: ABC 13 (KTRK) HOUSTON HD",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "470077",
-      "epg_name": "KTRK-DT",
+      "epg_id": "I13.1.21251.gracenote.com",
+      "epg_name": "US - ABC News Houston",
       "matched_key": "KTRK",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "470077"
     },
     {
       "layerseven_name": "US: ABC 13 LYNCHBURG VA (WSET)",
@@ -10302,6 +10490,15 @@
       "epg_name": "WVEC-DT",
       "matched_key": "WVEC",
       "match_method": "local-station"
+    },
+    {
+      "layerseven_name": "US: ABC 13 HD [LAS VEGAS]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I13.1.30785.gracenote.com",
+      "epg_name": "ABC Las Vegas",
+      "matched_key": "ABC LAS VEGAS",
+      "match_method": "exact"
     },
     {
       "layerseven_name": "US: ABC 13 ANCHORAGE AK (KYUR)",
@@ -10405,6 +10602,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "US: ABC 27 HD [HARRISBURG]",
+      "category": "US| ABC HD/4K",
+      "country": "US",
+      "epg_id": "I27.1.44627.gracenote.com",
+      "epg_name": "ABC Harrisburg",
+      "matched_key": "ABC HARRISBURG",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "US: ABC 30 (KDNL) ST. LOUIS HD",
       "category": "US| ABC HD/4K",
       "country": "US",
@@ -10445,10 +10651,11 @@
       "layerseven_name": "US: ABC (KABC)",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "470185",
-      "epg_name": "KABC-DT",
+      "epg_id": "I7.1.19570.gracenote.com",
+      "epg_name": "US - ABC Los Angeles",
       "matched_key": "KABC",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "470185"
     },
     {
       "layerseven_name": "US: ABC (KDNL)",
@@ -10518,10 +10725,11 @@
       "layerseven_name": "US: ABC (KTRK)",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "470077",
-      "epg_name": "KTRK-DT",
+      "epg_id": "I13.1.21251.gracenote.com",
+      "epg_name": "US - ABC News Houston",
       "matched_key": "KTRK",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "470077"
     },
     {
       "layerseven_name": "US: ABC (WABC)",
@@ -10656,10 +10864,11 @@
       "layerseven_name": "US: ABC (KGO) SAN FRANCISCO CALIFORNIA",
       "category": "US| ABC HD/4K",
       "country": "US",
-      "epg_id": "469603",
-      "epg_name": "KGO-LD",
+      "epg_id": "I7.1.19574.gracenote.com",
+      "epg_name": "US - ABC News San Francisco",
       "matched_key": "KGO",
-      "match_method": "exact"
+      "match_method": "preferred-local-station",
+      "direct_id_source": "469603"
     },
     {
       "layerseven_name": "US: ABC (KOAT) ALBUQUERQUE NEW MEXICO",
@@ -11047,6 +11256,15 @@
       "epg_id": "I438.73565.gracenote.com",
       "epg_name": "NBC Sports California",
       "matched_key": "NBC SPORTS CALIFORNIA",
+      "match_method": "exact"
+    },
+    {
+      "layerseven_name": "US: NBC SPORTS CHICAGO",
+      "category": "US| SPORT HD/4K",
+      "country": "US",
+      "epg_id": "I62.2.62338.gracenote.com",
+      "epg_name": "NBC Sports Chicago",
+      "matched_key": "NBC SPORTS CHICAGO",
       "match_method": "exact"
     },
     {
@@ -12994,6 +13212,15 @@
       "match_method": "exact"
     },
     {
+      "layerseven_name": "WNBA 9",
+      "category": "US| WNBA PPV",
+      "country": "US",
+      "epg_id": "I9.1.20455.gracenote.com",
+      "epg_name": "WGN 9",
+      "matched_key": "9",
+      "match_method": "exact"
+    },
+    {
       "layerseven_name": "NBA: LEAGUE PASS 1 ᴴᴰ",
       "category": "US| NBA TEAM PPV",
       "country": "US",
@@ -14617,8 +14844,8 @@
       "layerseven_name": "CA: TVA SPORTS",
       "category": "CA| CANADA HD/4K",
       "country": "CA",
-      "epg_id": "470578",
-      "epg_name": "TVA Sports HD",
+      "epg_id": "470720",
+      "epg_name": "TVA Sports 2 HD",
       "matched_key": "TVA SPORTS",
       "match_method": "exact"
     },
@@ -15085,8 +15312,8 @@
       "layerseven_name": "CA FR: TVA SPORTS HD",
       "category": "CA| SPORTS FR",
       "country": "CA",
-      "epg_id": "470578",
-      "epg_name": "TVA Sports HD",
+      "epg_id": "470720",
+      "epg_name": "TVA Sports 2 HD",
       "matched_key": "TVA SPORTS",
       "match_method": "exact"
     },
@@ -17767,8 +17994,8 @@
       "layerseven_name": "UK: STV NORTH ◉",
       "category": "UK| GENERAL HD/4K",
       "country": "UK",
-      "epg_id": "350682",
-      "epg_name": "STV North +1",
+      "epg_id": "9156",
+      "epg_name": "STV North",
       "matched_key": "STV NORTH",
       "match_method": "exact"
     },
@@ -22094,11 +22321,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: BUZZR",
-      "category": "US| ENTERTAINMENT HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: CBN",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US"
@@ -22430,16 +22652,6 @@
     },
     {
       "layerseven_name": "US: VSIN",
-      "category": "US| ENTERTAINMENT HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: WGN9",
-      "category": "US| ENTERTAINMENT HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: ION PLUS 4K",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US"
     },
@@ -25929,11 +26141,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: FOX WEATHER HD",
-      "category": "US| FOX HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: FOX SPORTS ARIZONA HD",
       "category": "US| FOX HD/4K",
       "country": "US"
@@ -26124,11 +26331,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: FOX 2 HD [SAN FRANCISCO]",
-      "category": "US| FOX HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: FOX 5 HD [SAN DIEGO]",
       "category": "US| FOX HD/4K",
       "country": "US"
@@ -26140,11 +26342,6 @@
     },
     {
       "layerseven_name": "US: FOX 5 PLUS HD [WASHINGTON]",
-      "category": "US| FOX HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: FOX 7 HD [AUSTIN]",
       "category": "US| FOX HD/4K",
       "country": "US"
     },
@@ -26174,16 +26371,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: FOX 21 HD [GREENVILLE SC]",
-      "category": "US| FOX HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: FOX 24 HD [FORT SMITH]",
-      "category": "US| FOX HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: FOX 35 PLUS HD [ORLANDO]",
       "category": "US| FOX HD/4K",
       "country": "US"
@@ -26209,17 +26396,7 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: CBS 2 WCBS (NEW YORK) HD",
-      "category": "US| CBS HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: CBS 13 (WSVF-CD2) HARRISONBURG HD",
-      "category": "US| CBS HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: CBS 46 (WGCL) ATLANTA HD",
       "category": "US| CBS HD/4K",
       "country": "US"
     },
@@ -26305,11 +26482,6 @@
     },
     {
       "layerseven_name": "US: NBC 7 HD [TRAVERSE CITY]",
-      "category": "US| NBC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: NBC 8 HD [LAREDO]",
       "category": "US| NBC HD/4K",
       "country": "US"
     },
@@ -26499,11 +26671,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: NBC 27 HD [TOPEKA]",
-      "category": "US| NBC HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: NBC 32 HD [BATON ROUGE]",
       "category": "US| NBC HD/4K",
       "country": "US"
@@ -26525,16 +26692,6 @@
     },
     {
       "layerseven_name": "US: NBC SD [SIOUX CITY]",
-      "category": "US| NBC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: NBC SPORTS CHICAGO 4K",
-      "category": "US| NBC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: NBC SPORTS CHICAGO HD",
       "category": "US| NBC HD/4K",
       "country": "US"
     },
@@ -26564,22 +26721,12 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: ABC HD [NEW YORK]",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: ABC NEWS INTERNATIONAL",
       "category": "US| ABC HD/4K",
       "country": "US"
     },
     {
       "layerseven_name": "US: ABC NEWS 2 HD",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: ABC 2 HD [ATLANTA]",
       "category": "US| ABC HD/4K",
       "country": "US"
     },
@@ -26609,16 +26756,6 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: ABC 9 HD [SYRACUSE]",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: ABC 10 HD [ALBANY]",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: ABC 13 HD [HAMPTON ROADS]",
       "category": "US| ABC HD/4K",
       "country": "US"
@@ -26629,22 +26766,12 @@
       "country": "US"
     },
     {
-      "layerseven_name": "US: ABC 13 HD [LAS VEGAS]",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
       "layerseven_name": "US: ABC 20 HD [SAN FRANCISCO]",
       "category": "US| ABC HD/4K",
       "country": "US"
     },
     {
       "layerseven_name": "US: ABC 25 HD [DISCTRICT OF COLUMBIA]",
-      "category": "US| ABC HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: ABC 27 HD [HARRISBURG]",
       "category": "US| ABC HD/4K",
       "country": "US"
     },
@@ -26790,11 +26917,6 @@
     },
     {
       "layerseven_name": "US: NBC GOLF",
-      "category": "US| SPORT HD/4K",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "US: NBC SPORTS CHICAGO",
       "category": "US| SPORT HD/4K",
       "country": "US"
     },
@@ -29785,11 +29907,6 @@
     },
     {
       "layerseven_name": "WNBA 8 Connecticut Sun @ Dallas Wings start:2024-08-17 02:30:00 stop:2024-08-17 04:30:00",
-      "category": "US| WNBA PPV",
-      "country": "US"
-    },
-    {
-      "layerseven_name": "WNBA 9",
       "category": "US| WNBA PPV",
       "country": "US"
     },
