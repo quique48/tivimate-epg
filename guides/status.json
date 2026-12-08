@@ -1,23 +1,23 @@
 {
   "errors": {},
-  "generated_at": "2026-12-07T08:21:40.999360+00:00",
+  "generated_at": "2026-12-08T02:07:37.104123+00:00",
   "groups": {
     "all": {
-      "channels": 9102,
-      "gzip_bytes": 53677688,
+      "channels": 9101,
+      "gzip_bytes": 53507424,
       "gzip_url": "guides/all.xml.gz",
-      "programmes": 788827,
+      "programmes": 791283,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
     },
     "ca": {
       "channels": 696,
-      "gzip_bytes": 3012061,
+      "gzip_bytes": 2907990,
       "gzip_url": "guides/ca.xml.gz",
-      "programmes": 60309,
+      "programmes": 61647,
       "updated_from_sources": true,
-      "xml_bytes": 23306414,
+      "xml_bytes": 23716459,
       "xml_url": "guides/ca.xml"
     },
     "chicago": {
@@ -31,31 +31,31 @@
     },
     "gb": {
       "channels": 1309,
-      "gzip_bytes": 13086273,
+      "gzip_bytes": 13016101,
       "gzip_url": "guides/gb.xml.gz",
-      "programmes": 155100,
+      "programmes": 155879,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
     },
     "layerseven": {
-      "channels": 9102,
-      "gzip_bytes": 53677688,
+      "channels": 9101,
+      "gzip_bytes": 53507424,
       "gzip_url": "guides/layerseven.xml.gz",
-      "programmes": 788827,
+      "programmes": 791283,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
     },
     "layerseven-custom": {
       "btn_plus_ppv_channels": 50,
-      "channels": 2963,
+      "channels": 2964,
       "cw_layerseven_entries": 58,
       "direct_station_aliases": 932,
       "disney_plus_channels": 0,
-      "fubo_programmes": 79,
+      "fubo_programmes": 80,
       "generic_event_channels": 599,
-      "gzip_bytes": 13632486,
+      "gzip_bytes": 13618370,
       "gzip_url": "guides/layerseven-custom.xml.gz",
       "hbo_epix_channels": 5,
       "matched_layerseven_entries": 2425,
@@ -70,7 +70,7 @@
       "nhl_ppv_channels": 48,
       "paramount_plus_channels": 0,
       "paramount_plus_ppv_channels": 300,
-      "programmes": 236048,
+      "programmes": 236502,
       "tudn_aliases": 1,
       "tudn_channels": 1,
       "unmatched_layerseven_entries": 5388,
@@ -79,12 +79,12 @@
       "xml_url": null
     },
     "sports": {
-      "channels": 523,
-      "gzip_bytes": 100553,
+      "channels": 522,
+      "gzip_bytes": 104098,
       "gzip_url": "guides/sports.xml.gz",
-      "programmes": 4631,
+      "programmes": 4970,
       "updated_from_sources": true,
-      "xml_bytes": 2333392,
+      "xml_bytes": 2484496,
       "xml_url": "guides/sports.xml"
     },
     "us": {
