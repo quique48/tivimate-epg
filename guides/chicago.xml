@@ -145,247 +145,7 @@
 		<display-name>62.2</display-name>
 		<icon src="https://zpmc.tmsimg.com/h3/NowShowing/62338/s104950_ll_h15_ab.png" />
 	</channel>
-	<programme channel="465058" start="20261209000000 +0000" stop="20261209023000 +0000">
-    <title lang="zh">NBA Basketball</title>
-    <desc />
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209023000 +0000" stop="20261209030000 +0000">
-    <title lang="zh">The Big Pro Football Show</title>
-    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209030000 +0000" stop="20261209053000 +0000">
-    <title lang="zh">NBA Basketball</title>
-    <desc>From the United Center in Chicago.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209053000 +0000" stop="20261209060000 +0000">
-    <title lang="zh">The Big Pro Football Show</title>
-    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209060000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Fight for Life With Tony Granato</title>
-    <desc>Conversations with athletes who have faced life-altering trauma and found the courage to rise.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209070000 +0000" stop="20261209073000 +0000">
-    <title lang="zh">The Big Pro Football Show</title>
-    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209073000 +0000" stop="20261209080000 +0000">
-    <title lang="zh">Live: The Chicago Lead</title>
-    <desc>Providing Chicago sports fans breaking news, analysis, features, and exclusive interviews and insights across the region's most relevant professional, collegiate, and high school sports stories and personalities.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209080000 +0000" stop="20261209083000 +0000">
-    <title lang="zh">Blackhawks Countdown Live</title>
-    <desc>Live pregame analysis and discussion.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209083000 +0000" stop="20261209110000 +0000">
-    <title lang="zh">Live: NHL Hockey</title>
-    <desc>From PPG Paints Arena in Pittsburgh.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209110000 +0000" stop="20261209113000 +0000">
-    <title lang="zh">Chicago Blackhawks Postgame Live</title>
-    <desc>Join host Pat Boyle to recap the Blackhawks game, complete with breakdowns of the key plays and postgame interviews with players and coaches.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209113000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">The Big Pro Football Show</title>
-    <desc>A look at the Bears, the Bears' NFC North division rivals, and the NFL at large with insightful, analytical, and entertaining content every day.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209120000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Fight for Life With Tony Granato</title>
-    <desc>Conversations with athletes who have faced life-altering trauma and found the courage to rise.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209130000 +0000" stop="20261209153000 +0000">
-    <title lang="zh">NHL Hockey</title>
-    <desc>From PPG Paints Arena in Pittsburgh.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209153000 +0000" stop="20261209160000 +0000">
-    <title lang="zh">MidWest Outdoors</title>
-    <desc>Hunting, boating, canoeing, camping, hiking, snowmobiling.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209160000 +0000" stop="20261209163000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209163000 +0000" stop="20261209170000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209170000 +0000" stop="20261209173000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209173000 +0000" stop="20261209180000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209180000 +0000" stop="20261209183000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209183000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209190000 +0000" stop="20261209193000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209193000 +0000" stop="20261209200000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209200000 +0000" stop="20261209203000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209203000 +0000" stop="20261209210000 +0000">
-    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
-    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209210000 +0000" stop="20261209213000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209213000 +0000" stop="20261209220000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209220000 +0000" stop="20261209223000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209223000 +0000" stop="20261209230000 +0000">
-    <title lang="zh">Paid Programming</title>
-    <desc>Paid programming.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209230000 +0000" stop="20261209233000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261209233000 +0000" stop="20261210000000 +0000">
-    <title lang="zh">The Aging Brain</title>
-    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465058" start="20261210000000 +0000" stop="20261210023000 +0000">
+	<programme channel="465058" start="20261210000000 +0000" stop="20261210023000 +0000">
     <title lang="zh">NHL Hockey</title>
     <desc>From PPG Paints Arena in Pittsburgh.</desc>
     <date>20261210</date>
@@ -745,7 +505,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465058" start="20261211130000 +0000" stop="20261212000000 +0000">
+  <programme channel="465058" start="20261211130000 +0000" stop="20261211153000 +0000">
     <title lang="zh">NBA Basketball</title>
     <desc />
     <date>20261211</date>
@@ -753,34 +513,498 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261209000000 +0000" stop="20261209060000 +0000">
-    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465058" start="20261211153000 +0000" stop="20261211160000 +0000">
+    <title lang="zh">Pro Football Weekly TV Podcast</title>
+    <desc>The best coverage in the NFL means fantasy football tips, rumors, buzz, predictions, NFL debates and the best NFL Draft coverage in the business.</desc>
+    <date>20261211</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261209060000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465058" start="20261211160000 +0000" stop="20261211163000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261211</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261209120000 +0000" stop="20261209180000 +0000">
-    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465058" start="20261211163000 +0000" stop="20261211170000 +0000">
+    <title lang="zh">The Aging Brain</title>
+    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
+    <date>20261211</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261209180000 +0000" stop="20261210000000 +0000">
-    <title lang="zh">Next game: Chicago Bears at Miami Dolphins at 12/13/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Bears at Miami Dolphins @ Hard Rock Stadium in Miami Gardens on CBS at 12/13/2026 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465058" start="20261211170000 +0000" stop="20261211173000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211173000 +0000" stop="20261211180000 +0000">
+    <title lang="zh">The Aging Brain</title>
+    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211180000 +0000" stop="20261211183000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211183000 +0000" stop="20261211190000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211190000 +0000" stop="20261211193000 +0000">
+    <title lang="zh">The Aging Brain</title>
+    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211193000 +0000" stop="20261211200000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211200000 +0000" stop="20261211203000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211203000 +0000" stop="20261211210000 +0000">
+    <title lang="zh">Men's Health - All-Natural Secret for Prostate Health</title>
+    <desc>Prosvent is a doctor-formulated blend of rejuvenating herbs and nutrients that help protect overall prostate health.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211210000 +0000" stop="20261211213000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211213000 +0000" stop="20261211220000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211220000 +0000" stop="20261211223000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211223000 +0000" stop="20261211230000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211230000 +0000" stop="20261211233000 +0000">
+    <title lang="zh">Paid Programming</title>
+    <desc>Paid programming.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261211233000 +0000" stop="20261212000000 +0000">
+    <title lang="zh">The Aging Brain</title>
+    <desc>Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212000000 +0000" stop="20261212023000 +0000">
+    <title lang="zh">NHL Hockey</title>
+    <desc>The Blackhawks play the first of back-to-back games against Canadian clubs when they visit the Jets. Chicago's season-opening road trip got off to a rocky start when it lost to Utah in the relocated Hockey Club's first contest at the Delta Center.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212023000 +0000" stop="20261212030000 +0000">
+    <title lang="zh">Pro Football Weekly</title>
+    <desc>NFL news and highlights plus a preview of the week's top match-ups.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212030000 +0000" stop="20261212053000 +0000">
+    <title lang="zh">NBA Basketball</title>
+    <desc />
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212053000 +0000" stop="20261212060000 +0000">
+    <title lang="zh">Pro Football Weekly TV Podcast</title>
+    <desc>The best coverage in the NFL means fantasy football tips, rumors, buzz, predictions, NFL debates and the best NFL Draft coverage in the business.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212060000 +0000" stop="20261212070000 +0000">
+    <title lang="zh">Bears Podcast</title>
+    <desc>Get the latest on the Chicago Bears with Ruthie Polinsky and Clay Harbor, featuring game previews, reactions, analysis and exclusive interviews.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212070000 +0000" stop="20261212073000 +0000">
+    <title lang="zh">Pro Football Weekly</title>
+    <desc>NFL news and highlights plus a preview of the week's top match-ups.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212073000 +0000" stop="20261212080000 +0000">
+    <title lang="zh">Pro Football Weekly TV Podcast</title>
+    <desc>The best coverage in the NFL means fantasy football tips, rumors, buzz, predictions, NFL debates and the best NFL Draft coverage in the business.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212080000 +0000" stop="20261212090000 +0000">
+    <title lang="zh">Bears Podcast</title>
+    <desc>Get the latest on the Chicago Bears with Ruthie Polinsky and Clay Harbor, featuring game previews, reactions, analysis and exclusive interviews.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212090000 +0000" stop="20261212113000 +0000">
+    <title lang="zh">Live: USHL Hockey</title>
+    <desc>From USG Arena in Chicago.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212113000 +0000" stop="20261212123000 +0000">
+    <title lang="zh">Bears Podcast</title>
+    <desc>Get the latest on the Chicago Bears with Ruthie Polinsky and Clay Harbor, featuring game previews, reactions, analysis and exclusive interviews.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212123000 +0000" stop="20261212130000 +0000">
+    <title lang="zh">Pro Football Weekly</title>
+    <desc>NFL news and highlights plus a preview of the week's top match-ups.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465058" start="20261212130000 +0000" stop="20261213000000 +0000">
+    <title lang="zh">NBA G League Basketball</title>
+    <desc>From Public Auditorium in Cleveland, Ohio.</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261210000000 +0000" stop="20261210060000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261210060000 +0000" stop="20261210120000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261210120000 +0000" stop="20261210180000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261210180000 +0000" stop="20261211000000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211000000 +0000" stop="20261211060000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211060000 +0000" stop="20261211080000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211080000 +0000" stop="20261211103000 +0000">
+    <title lang="zh">Chicago Blackhawks at Winnipeg Jets</title>
+    <desc>Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211103000 +0000" stop="20261211110000 +0000">
+    <title lang="zh">Chicago Blackhawks at Winnipeg Jets possible Overtime</title>
+    <desc />
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211110000 +0000" stop="20261211170000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211170000 +0000" stop="20261211230000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261211230000 +0000" stop="20261212050000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261211</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261212050000 +0000" stop="20261212110000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261212110000 +0000" stop="20261212170000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261212170000 +0000" stop="20261212230000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261212230000 +0000" stop="20261213050000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261212</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213050000 +0000" stop="20261213080000 +0000">
+    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
+    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213080000 +0000" stop="20261213103000 +0000">
+    <title lang="zh">Utah Mammoth at Chicago Blackhawks</title>
+    <desc>Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+</desc>
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213103000 +0000" stop="20261213110000 +0000">
+    <title lang="zh">Utah Mammoth at Chicago Blackhawks possible Overtime</title>
+    <desc />
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213110000 +0000" stop="20261213170000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213170000 +0000" stop="20261213230000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261213230000 +0000" stop="20261214050000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261213</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261214050000 +0000" stop="20261214110000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261214</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261214110000 +0000" stop="20261214170000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261214</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261214170000 +0000" stop="20261214230000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261214</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261214230000 +0000" stop="20261215050000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261214</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261215050000 +0000" stop="20261215110000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261215</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261215110000 +0000" stop="20261215170000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261215</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261215170000 +0000" stop="20261215230000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261215</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261215230000 +0000" stop="20261216050000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261215</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261216050000 +0000" stop="20261216110000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261216</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261216110000 +0000" stop="20261216170000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261216</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261216170000 +0000" stop="20261216230000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261216</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="465634" start="20261216230000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
+    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -993,7 +1217,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465677" start="20261216000000 +0000" stop="20261217000000 +0000">
+  <programme channel="465677" start="20261216000000 +0000" stop="20261216060000 +0000">
     <title lang="zh">Next game: Chicago Bears at Buffalo Bills at 12/19/2026 08:20 PM EST</title>
     <desc>Next game: Chicago Bears at Buffalo Bills @ Highmark Stadium in Orchard Park on CBS at 12/19/2026 08:20 PM EST</desc>
     <date>20261216</date>
@@ -1001,34 +1225,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261209010000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Next game: Chicago Bulls at Orlando Magic at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Bulls at Orlando Magic @ Kia Center in Orlando at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465677" start="20261216060000 +0000" stop="20261216120000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Buffalo Bills at 12/19/2026 08:20 PM EST</title>
+    <desc>Next game: Chicago Bears at Buffalo Bills @ Highmark Stadium in Orchard Park on CBS at 12/19/2026 08:20 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261209070000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Next game: Chicago Bulls at Orlando Magic at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Bulls at Orlando Magic @ Kia Center in Orlando at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465677" start="20261216120000 +0000" stop="20261216180000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Buffalo Bills at 12/19/2026 08:20 PM EST</title>
+    <desc>Next game: Chicago Bears at Buffalo Bills @ Highmark Stadium in Orchard Park on CBS at 12/19/2026 08:20 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261209130000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">Next game: Chicago Bulls at Orlando Magic at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Bulls at Orlando Magic @ Kia Center in Orlando at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465677" start="20261216180000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Buffalo Bills at 12/19/2026 08:20 PM EST</title>
+    <desc>Next game: Chicago Bears at Buffalo Bills @ Highmark Stadium in Orchard Park on CBS at 12/19/2026 08:20 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261209190000 +0000" stop="20261210010000 +0000">
-    <title lang="zh">Next game: Chicago Bulls at Orlando Magic at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Bulls at Orlando Magic @ Kia Center in Orlando at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465677" start="20261217000000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">Next game: Chicago Bears at Buffalo Bills at 12/19/2026 08:20 PM EST</title>
+    <desc>Next game: Chicago Bears at Buffalo Bills @ Highmark Stadium in Orchard Park on CBS at 12/19/2026 08:20 PM EST</desc>
+    <date>20261217</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1265,7 +1489,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465543" start="20261215190000 +0000" stop="20261216000000 +0000">
+  <programme channel="465543" start="20261215190000 +0000" stop="20261216010000 +0000">
     <title lang="zh">Next game: Utah Jazz at Chicago Bulls at 12/16/2026 08:00 PM EST</title>
     <desc>Next game: Utah Jazz at Chicago Bulls @ United Center in Chicago on KJZZ-TV at 12/16/2026 08:00 PM EST</desc>
     <date>20261215</date>
@@ -1273,34 +1497,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261209010000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465543" start="20261216010000 +0000" stop="20261216070000 +0000">
+    <title lang="zh">Next game: Utah Jazz at Chicago Bulls at 12/16/2026 08:00 PM EST</title>
+    <desc>Next game: Utah Jazz at Chicago Bulls @ United Center in Chicago on KJZZ-TV at 12/16/2026 08:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261209070000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465543" start="20261216070000 +0000" stop="20261216130000 +0000">
+    <title lang="zh">Next game: Utah Jazz at Chicago Bulls at 12/16/2026 08:00 PM EST</title>
+    <desc>Next game: Utah Jazz at Chicago Bulls @ United Center in Chicago on KJZZ-TV at 12/16/2026 08:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261209130000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465543" start="20261216130000 +0000" stop="20261216190000 +0000">
+    <title lang="zh">Next game: Utah Jazz at Chicago Bulls at 12/16/2026 08:00 PM EST</title>
+    <desc>Next game: Utah Jazz at Chicago Bulls @ United Center in Chicago on KJZZ-TV at 12/16/2026 08:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261209190000 +0000" stop="20261210010000 +0000">
-    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
-    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="465543" start="20261216190000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next game: Utah Jazz at Chicago Bulls at 12/16/2026 08:00 PM EST</title>
+    <desc>Next game: Utah Jazz at Chicago Bulls @ United Center in Chicago on KJZZ-TV at 12/16/2026 08:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1489,7 +1713,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576468" start="20261215190000 +0000" stop="20261216000000 +0000">
+  <programme channel="576468" start="20261215190000 +0000" stop="20261216010000 +0000">
     <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
     <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
     <date>20261215</date>
@@ -1497,34 +1721,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261209010000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576468" start="20261216010000 +0000" stop="20261216070000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261209070000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576468" start="20261216070000 +0000" stop="20261216130000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261209130000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576468" start="20261216130000 +0000" stop="20261216190000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261209190000 +0000" stop="20261210010000 +0000">
-    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576468" start="20261216190000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next match: Chicago Fire FC at Philadelphia Union at 02/20/2027 01:00 PM EST</title>
+    <desc>Next match: Chicago Fire FC at Philadelphia Union @  on Apple TV at 02/20/2027 01:00 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1713,7 +1937,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576478" start="20261215190000 +0000" stop="20261216000000 +0000">
+  <programme channel="576478" start="20261215190000 +0000" stop="20261216010000 +0000">
     <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
     <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
     <date>20261215</date>
@@ -1721,34 +1945,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261209010000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576478" start="20261216010000 +0000" stop="20261216070000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261209070000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576478" start="20261216070000 +0000" stop="20261216130000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261209130000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576478" start="20261216130000 +0000" stop="20261216190000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261209190000 +0000" stop="20261210010000 +0000">
-    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
-    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
-    <date>20261209</date>
+  <programme channel="576478" start="20261216190000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next game: Chicago Cubs at Athletics Athletics at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago Cubs at Athletics Athletics @ Hohokam Stadium in Mesa at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1937,7 +2161,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576563" start="20261215190000 +0000" stop="20261216000000 +0000">
+  <programme channel="576563" start="20261215190000 +0000" stop="20261216010000 +0000">
     <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
     <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
     <date>20261215</date>
@@ -1945,34 +2169,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576572" start="20261209010000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261209</date>
+  <programme channel="576563" start="20261216010000 +0000" stop="20261216070000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576572" start="20261209070000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261209</date>
+  <programme channel="576563" start="20261216070000 +0000" stop="20261216130000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576572" start="20261209130000 +0000" stop="20261209190000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261209</date>
+  <programme channel="576563" start="20261216130000 +0000" stop="20261216190000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576572" start="20261209190000 +0000" stop="20261210010000 +0000">
-    <title lang="zh">Future Events for Chicago Sky not found yet</title>
-    <desc />
-    <date>20261209</date>
+  <programme channel="576563" start="20261216190000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Next game: Chicago White Sox at Los Angeles Dodgers at 02/19/2027 03:05 PM EST</title>
+    <desc>Next game: Chicago White Sox at Los Angeles Dodgers @ Camelback Ranch - Glendale in Phoenix at 02/19/2027 03:05 PM EST</desc>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2145,7 +2369,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="576572" start="20261215070000 +0000" stop="20261216000000 +0000">
+  <programme channel="576572" start="20261215070000 +0000" stop="20261215130000 +0000">
     <title lang="zh">Future Events for Chicago Sky not found yet</title>
     <desc />
     <date>20261215</date>
@@ -2153,274 +2377,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465634" start="20261209050000 +0000" stop="20261209083000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Pittsburgh Penguins at 12/08/2026 07:30 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Pittsburgh Penguins @ PPG Paints Arena in Pittsburgh on ESPN+ at 12/08/2026 07:30 PM EST</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261209083000 +0000" stop="20261209110000 +0000">
-    <title lang="zh">Chicago Blackhawks at Pittsburgh Penguins</title>
-    <desc>Chicago Blackhawks at Pittsburgh Penguins @ PPG Paints Arena in Pittsburgh on ESPN+</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261209110000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">Chicago Blackhawks at Pittsburgh Penguins possible Overtime</title>
+  <programme channel="576572" start="20261215130000 +0000" stop="20261215190000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
     <desc />
-    <date>20261209</date>
+    <date>20261215</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465634" start="20261209120000 +0000" stop="20261209180000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261209180000 +0000" stop="20261210000000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261209</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261210000000 +0000" stop="20261210060000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261210</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261210060000 +0000" stop="20261210120000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261210</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261210120000 +0000" stop="20261210180000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261210</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261210180000 +0000" stop="20261211000000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261210</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211000000 +0000" stop="20261211060000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211060000 +0000" stop="20261211080000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Winnipeg Jets at 12/10/2026 07:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+ at 12/10/2026 07:00 PM EST</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211080000 +0000" stop="20261211103000 +0000">
-    <title lang="zh">Chicago Blackhawks at Winnipeg Jets</title>
-    <desc>Chicago Blackhawks at Winnipeg Jets @ Canada Life Centre in Winnipeg on ESPN+</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211103000 +0000" stop="20261211110000 +0000">
-    <title lang="zh">Chicago Blackhawks at Winnipeg Jets possible Overtime</title>
+  <programme channel="576572" start="20261215190000 +0000" stop="20261216010000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
     <desc />
-    <date>20261211</date>
+    <date>20261215</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465634" start="20261211110000 +0000" stop="20261211170000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211170000 +0000" stop="20261211230000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261211230000 +0000" stop="20261212050000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261211</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261212050000 +0000" stop="20261212110000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261212</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261212110000 +0000" stop="20261212170000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261212</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261212170000 +0000" stop="20261212230000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261212</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261212230000 +0000" stop="20261213050000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261212</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261213050000 +0000" stop="20261213080000 +0000">
-    <title lang="zh">Next game: Utah Mammoth at Chicago Blackhawks at 12/12/2026 07:00 PM EST</title>
-    <desc>Next game: Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+ at 12/12/2026 07:00 PM EST</desc>
-    <date>20261213</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261213080000 +0000" stop="20261213103000 +0000">
-    <title lang="zh">Utah Mammoth at Chicago Blackhawks</title>
-    <desc>Utah Mammoth at Chicago Blackhawks @ United Center in Chicago on ESPN+</desc>
-    <date>20261213</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261213103000 +0000" stop="20261213110000 +0000">
-    <title lang="zh">Utah Mammoth at Chicago Blackhawks possible Overtime</title>
+  <programme channel="576572" start="20261216010000 +0000" stop="20261216070000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
     <desc />
-    <date>20261213</date>
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="465634" start="20261213110000 +0000" stop="20261213170000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261213</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261213170000 +0000" stop="20261213230000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261213</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261213230000 +0000" stop="20261214050000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261213</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261214050000 +0000" stop="20261214110000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261214</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261214110000 +0000" stop="20261214170000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261214</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261214170000 +0000" stop="20261214230000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261214</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261214230000 +0000" stop="20261215050000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261214</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261215050000 +0000" stop="20261215110000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261215</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261215110000 +0000" stop="20261215170000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261215</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261215170000 +0000" stop="20261215230000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261215</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="465634" start="20261215230000 +0000" stop="20261216000000 +0000">
-    <title lang="zh">Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 01:00 PM EST</title>
-    <desc>Next game: Chicago Blackhawks at Ottawa Senators @ PSD Bank Dome in Düsseldorf on CHSN at 12/18/2026 01:00 PM EST</desc>
-    <date>20261215</date>
+  <programme channel="576572" start="20261216070000 +0000" stop="20261217000000 +0000">
+    <title lang="zh">Future Events for Chicago Sky not found yet</title>
+    <desc />
+    <date>20261216</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
