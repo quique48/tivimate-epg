@@ -14466,8 +14466,8 @@
       "layerseven_name": "CA: CTV TORONTO",
       "category": "CA| CANADA HD/4K",
       "country": "CA",
-      "epg_id": "470859",
-      "epg_name": "CTV Toronto HD",
+      "epg_id": "470799",
+      "epg_name": "CTV Two - Toronto",
       "matched_key": "CTV TORONTO",
       "match_method": "exact"
     },
@@ -18957,7 +18957,7 @@
       "layerseven_name": "UK: BLOOMBERG HD ◉",
       "category": "UK| NEWS",
       "country": "UK",
-      "epg_id": "12464",
+      "epg_id": "486803",
       "epg_name": "Bloomberg HD",
       "matched_key": "BLOOMBERG",
       "match_method": "exact"
@@ -18966,7 +18966,7 @@
       "layerseven_name": "UK: BLOOMBERG HEVC ◉",
       "category": "UK| NEWS",
       "country": "UK",
-      "epg_id": "12464",
+      "epg_id": "486803",
       "epg_name": "Bloomberg HD",
       "matched_key": "BLOOMBERG",
       "match_method": "exact"
@@ -20217,7 +20217,7 @@
       "layerseven_name": "UK: BLOOMBERG HEVC HD",
       "category": "UK| DOCUMENTARY HEVC",
       "country": "UK",
-      "epg_id": "12464",
+      "epg_id": "486803",
       "epg_name": "Bloomberg HD",
       "matched_key": "BLOOMBERG",
       "match_method": "exact"
@@ -20253,7 +20253,7 @@
       "layerseven_name": "UK: BLOOMBERG HEVC 4K",
       "category": "UK| DOCUMENTARY HEVC",
       "country": "UK",
-      "epg_id": "12464",
+      "epg_id": "486803",
       "epg_name": "Bloomberg HD",
       "matched_key": "BLOOMBERG",
       "match_method": "exact"
