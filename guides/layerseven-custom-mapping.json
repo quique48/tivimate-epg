@@ -15609,8 +15609,8 @@
       "layerseven_name": "CA EN: CRAVE1 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470845",
-      "epg_name": "Crave 1 West HD",
+      "epg_id": "470800",
+      "epg_name": "Crave1 HD",
       "matched_key": "CRAVE1",
       "match_method": "exact"
     },
@@ -15627,8 +15627,8 @@
       "layerseven_name": "CA EN: CRAVE3 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470592",
-      "epg_name": "Crave 3 West HD",
+      "epg_id": "470433",
+      "epg_name": "Crave3 HD",
       "matched_key": "CRAVE3",
       "match_method": "exact"
     },
@@ -20163,8 +20163,8 @@
       "layerseven_name": "UK: NAT GEO +1 ◉",
       "category": "UK| DOCUMENTARY HD/4K",
       "country": "UK",
-      "epg_id": "12565",
-      "epg_name": "Nat Geo",
+      "epg_id": "12083",
+      "epg_name": "Nat Geo Wild",
       "matched_key": "NAT GEO",
       "match_method": "exact"
     },
@@ -20172,8 +20172,8 @@
       "layerseven_name": "UK: NAT GEO 4K ◉",
       "category": "UK| DOCUMENTARY HD/4K",
       "country": "UK",
-      "epg_id": "12565",
-      "epg_name": "Nat Geo",
+      "epg_id": "12083",
+      "epg_name": "Nat Geo Wild",
       "matched_key": "NAT GEO",
       "match_method": "exact"
     },
