@@ -15618,8 +15618,8 @@
       "layerseven_name": "CA EN: CRAVE2 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470445",
-      "epg_name": "Crave2",
+      "epg_id": "470403",
+      "epg_name": "Crave 2 West HD",
       "matched_key": "CRAVE2",
       "match_method": "exact"
     },
@@ -15627,8 +15627,8 @@
       "layerseven_name": "CA EN: CRAVE3 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470433",
-      "epg_name": "Crave3 HD",
+      "epg_id": "470592",
+      "epg_name": "Crave 3 West HD",
       "matched_key": "CRAVE3",
       "match_method": "exact"
     },
@@ -18930,8 +18930,8 @@
       "layerseven_name": "UK: CNBC ◉",
       "category": "UK| NEWS",
       "country": "UK",
-      "epg_id": "I377.68892.schedulesdirect.org",
-      "epg_name": "CNBC",
+      "epg_id": "I378.113145.schedulesdirect.org",
+      "epg_name": "CNBC HD",
       "matched_key": "CNBC",
       "match_method": "exact"
     },
@@ -19758,7 +19758,7 @@
       "layerseven_name": "UK: 24/7 SPIDER MAN 4K",
       "category": "UK| 24/7 HD/4K",
       "country": "UK",
-      "epg_id": "9553",
+      "epg_id": "12025",
       "epg_name": "Spider-Man HD",
       "matched_key": "SPIDER MAN",
       "match_method": "exact"
@@ -21054,8 +21054,8 @@
       "layerseven_name": "UK: MANCHESTER UNITED HD ◉",
       "category": "UK| SPORT HD/4K",
       "country": "UK",
-      "epg_id": "I731.91178.schedulesdirect.org",
-      "epg_name": "Manchester United Television HD",
+      "epg_id": "I730.21813.schedulesdirect.org",
+      "epg_name": "Manchester United Television",
       "matched_key": "MANCHESTER UNITED",
       "match_method": "exact"
     },
