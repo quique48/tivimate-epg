@@ -265,7 +265,7 @@
       "layerseven_name": "US: COURT TV HD",
       "category": "US| ENTERTAINMENT HD/4K",
       "country": "US",
-      "epg_id": "I9.3.83118.gracenote.com",
+      "epg_id": "465226",
       "epg_name": "Court TV",
       "matched_key": "COURT TV",
       "match_method": "exact"
@@ -3547,8 +3547,8 @@
       "layerseven_name": "US: FOX (KFXL) LINCOLN HD ",
       "category": "US| FOX HD/4K",
       "country": "US",
-      "epg_id": "466010",
-      "epg_name": "KFXL-DT",
+      "epg_id": "468083",
+      "epg_name": "KFXL-LD",
       "matched_key": "KFXL",
       "match_method": "exact"
     },
@@ -4880,8 +4880,8 @@
       "layerseven_name": "US: FOX 51 (KFXL) LINCOLN HD ",
       "category": "US| FOX HD/4K",
       "country": "US",
-      "epg_id": "466010",
-      "epg_name": "KFXL-DT",
+      "epg_id": "468083",
+      "epg_name": "KFXL-LD",
       "matched_key": "KFXL",
       "match_method": "exact"
     },
@@ -5615,7 +5615,7 @@
       "layerseven_name": "US: CW PIX 11 HD",
       "category": "US| CW HD/4K",
       "country": "US",
-      "epg_id": "470565",
+      "epg_id": "466511",
       "epg_name": "WPIX-DT",
       "matched_key": "WPIX-DT",
       "match_method": "cw-station"
@@ -14844,8 +14844,8 @@
       "layerseven_name": "CA: TVA SPORTS",
       "category": "CA| CANADA HD/4K",
       "country": "CA",
-      "epg_id": "470578",
-      "epg_name": "TVA Sports HD",
+      "epg_id": "470720",
+      "epg_name": "TVA Sports 2 HD",
       "matched_key": "TVA SPORTS",
       "match_method": "exact"
     },
@@ -15312,8 +15312,8 @@
       "layerseven_name": "CA FR: TVA SPORTS HD",
       "category": "CA| SPORTS FR",
       "country": "CA",
-      "epg_id": "470578",
-      "epg_name": "TVA Sports HD",
+      "epg_id": "470720",
+      "epg_name": "TVA Sports 2 HD",
       "matched_key": "TVA SPORTS",
       "match_method": "exact"
     },
