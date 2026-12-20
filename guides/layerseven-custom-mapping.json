@@ -5615,7 +5615,7 @@
       "layerseven_name": "US: CW PIX 11 HD",
       "category": "US| CW HD/4K",
       "country": "US",
-      "epg_id": "466511",
+      "epg_id": "470565",
       "epg_name": "WPIX-DT",
       "matched_key": "WPIX-DT",
       "match_method": "cw-station"
@@ -19758,7 +19758,7 @@
       "layerseven_name": "UK: 24/7 SPIDER MAN 4K",
       "category": "UK| 24/7 HD/4K",
       "country": "UK",
-      "epg_id": "12025",
+      "epg_id": "9553",
       "epg_name": "Spider-Man HD",
       "matched_key": "SPIDER MAN",
       "match_method": "exact"
