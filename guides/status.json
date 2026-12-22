@@ -1,12 +1,12 @@
 {
   "errors": {},
-  "generated_at": "2026-12-21T15:32:27.380973+00:00",
+  "generated_at": "2026-12-22T00:41:26.321341+00:00",
   "groups": {
     "all": {
-      "channels": 9103,
-      "gzip_bytes": 53534002,
+      "channels": 9100,
+      "gzip_bytes": 53483865,
       "gzip_url": "guides/all.xml.gz",
-      "programmes": 786099,
+      "programmes": 786867,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -30,19 +30,19 @@
       "xml_url": "guides/chicago.xml"
     },
     "gb": {
-      "channels": 1308,
-      "gzip_bytes": 12977669,
+      "channels": 1305,
+      "gzip_bytes": 12928813,
       "gzip_url": "guides/gb.xml.gz",
-      "programmes": 150803,
+      "programmes": 151656,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
     },
     "layerseven": {
-      "channels": 9103,
-      "gzip_bytes": 53534002,
+      "channels": 9100,
+      "gzip_bytes": 53483865,
       "gzip_url": "guides/layerseven.xml.gz",
-      "programmes": 786099,
+      "programmes": 786867,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -53,9 +53,9 @@
       "cw_layerseven_entries": 58,
       "direct_station_aliases": 931,
       "disney_plus_channels": 0,
-      "fubo_programmes": 77,
+      "fubo_programmes": 79,
       "generic_event_channels": 599,
-      "gzip_bytes": 13560263,
+      "gzip_bytes": 13559464,
       "gzip_url": "guides/layerseven-custom.xml.gz",
       "hbo_epix_channels": 5,
       "matched_layerseven_entries": 2425,
@@ -70,7 +70,7 @@
       "nhl_ppv_channels": 48,
       "paramount_plus_channels": 0,
       "paramount_plus_ppv_channels": 300,
-      "programmes": 232428,
+      "programmes": 233034,
       "tudn_aliases": 1,
       "tudn_channels": 1,
       "unmatched_layerseven_entries": 5388,
@@ -80,11 +80,11 @@
     },
     "sports": {
       "channels": 524,
-      "gzip_bytes": 91331,
+      "gzip_bytes": 90458,
       "gzip_url": "guides/sports.xml.gz",
-      "programmes": 4751,
+      "programmes": 4666,
       "updated_from_sources": true,
-      "xml_bytes": 2413129,
+      "xml_bytes": 2372988,
       "xml_url": "guides/sports.xml"
     },
     "us": {
