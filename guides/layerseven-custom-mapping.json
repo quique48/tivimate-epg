@@ -14637,8 +14637,8 @@
       "layerseven_name": "CA: KTLA",
       "category": "CA| CANADA HD/4K",
       "country": "CA",
-      "epg_id": "470625",
-      "epg_name": "KTLA",
+      "epg_id": "470373",
+      "epg_name": "KTLA-DT",
       "matched_key": "KTLA",
       "match_method": "exact"
     },
@@ -15618,8 +15618,8 @@
       "layerseven_name": "CA EN: CRAVE2 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470403",
-      "epg_name": "Crave 2 West HD",
+      "epg_id": "470445",
+      "epg_name": "Crave2",
       "matched_key": "CRAVE2",
       "match_method": "exact"
     },
@@ -17994,8 +17994,8 @@
       "layerseven_name": "UK: STV NORTH ◉",
       "category": "UK| GENERAL HD/4K",
       "country": "UK",
-      "epg_id": "9156",
-      "epg_name": "STV North",
+      "epg_id": "350682",
+      "epg_name": "STV North +1",
       "matched_key": "STV NORTH",
       "match_method": "exact"
     },
