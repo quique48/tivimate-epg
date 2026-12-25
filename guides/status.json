@@ -1,12 +1,12 @@
 {
   "errors": {},
-  "generated_at": "2026-12-25T06:10:42.203176+00:00",
+  "generated_at": "2026-12-25T13:55:28.358853+00:00",
   "groups": {
     "all": {
       "channels": 9098,
-      "gzip_bytes": 63572552,
+      "gzip_bytes": 63576766,
       "gzip_url": "guides/all.xml.gz",
-      "programmes": 915110,
+      "programmes": 915520,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -40,9 +40,9 @@
     },
     "layerseven": {
       "channels": 9098,
-      "gzip_bytes": 63572552,
+      "gzip_bytes": 63576766,
       "gzip_url": "guides/layerseven.xml.gz",
-      "programmes": 915110,
+      "programmes": 915520,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -55,7 +55,7 @@
       "disney_plus_channels": 0,
       "fubo_programmes": 68,
       "generic_event_channels": 599,
-      "gzip_bytes": 15261038,
+      "gzip_bytes": 15261632,
       "gzip_url": "guides/layerseven-custom.xml.gz",
       "hbo_epix_channels": 5,
       "matched_layerseven_entries": 2425,
@@ -70,7 +70,7 @@
       "nhl_ppv_channels": 48,
       "paramount_plus_channels": 0,
       "paramount_plus_ppv_channels": 300,
-      "programmes": 276399,
+      "programmes": 276448,
       "tudn_aliases": 1,
       "tudn_channels": 1,
       "unmatched_layerseven_entries": 5388,
@@ -80,11 +80,11 @@
     },
     "sports": {
       "channels": 524,
-      "gzip_bytes": 95572,
+      "gzip_bytes": 99777,
       "gzip_url": "guides/sports.xml.gz",
-      "programmes": 4511,
+      "programmes": 4921,
       "updated_from_sources": true,
-      "xml_bytes": 2318439,
+      "xml_bytes": 2501329,
       "xml_url": "guides/sports.xml"
     },
     "us": {
