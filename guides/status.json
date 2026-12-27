@@ -1,12 +1,12 @@
 {
   "errors": {},
-  "generated_at": "2026-12-27T13:26:07.608851+00:00",
+  "generated_at": "2026-12-27T22:21:19.803632+00:00",
   "groups": {
     "all": {
       "channels": 9097,
-      "gzip_bytes": 56391390,
+      "gzip_bytes": 56392669,
       "gzip_url": "guides/all.xml.gz",
-      "programmes": 780238,
+      "programmes": 780260,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -40,9 +40,9 @@
     },
     "layerseven": {
       "channels": 9097,
-      "gzip_bytes": 56391390,
+      "gzip_bytes": 56392669,
       "gzip_url": "guides/layerseven.xml.gz",
-      "programmes": 780238,
+      "programmes": 780260,
       "updated_from_sources": true,
       "xml_bytes": 0,
       "xml_url": null
@@ -55,7 +55,7 @@
       "disney_plus_channels": 0,
       "fubo_programmes": 73,
       "generic_event_channels": 599,
-      "gzip_bytes": 14024273,
+      "gzip_bytes": 14024283,
       "gzip_url": "guides/layerseven-custom.xml.gz",
       "hbo_epix_channels": 5,
       "matched_layerseven_entries": 2425,
@@ -80,11 +80,11 @@
     },
     "sports": {
       "channels": 524,
-      "gzip_bytes": 108616,
+      "gzip_bytes": 109898,
       "gzip_url": "guides/sports.xml.gz",
-      "programmes": 5109,
+      "programmes": 5131,
       "updated_from_sources": true,
-      "xml_bytes": 2603114,
+      "xml_bytes": 2616999,
       "xml_url": "guides/sports.xml"
     },
     "us": {
