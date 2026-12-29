@@ -14475,8 +14475,8 @@
       "layerseven_name": "CA: CTV VANCOUVER",
       "category": "CA| CANADA HD/4K",
       "country": "CA",
-      "epg_id": "470678",
-      "epg_name": "CTV Two - Vancouver/Victoria",
+      "epg_id": "470456",
+      "epg_name": "CTV Vancouver HD",
       "matched_key": "CTV VANCOUVER",
       "match_method": "exact"
     },
@@ -15609,8 +15609,8 @@
       "layerseven_name": "CA EN: CRAVE1 HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470800",
-      "epg_name": "Crave1 HD",
+      "epg_id": "470845",
+      "epg_name": "Crave 1 West HD",
       "matched_key": "CRAVE1",
       "match_method": "exact"
     },
@@ -15681,8 +15681,8 @@
       "layerseven_name": "CA EN: CTV VANCOUVER HD",
       "category": "CA| GENERAL EN",
       "country": "CA",
-      "epg_id": "470678",
-      "epg_name": "CTV Two - Vancouver/Victoria",
+      "epg_id": "470456",
+      "epg_name": "CTV Vancouver HD",
       "matched_key": "CTV VANCOUVER",
       "match_method": "exact"
     },
